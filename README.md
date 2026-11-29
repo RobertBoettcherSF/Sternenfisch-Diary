@@ -11,11 +11,11 @@ Each day is one Markdown file, `YYYY/MM/DD.md`. Copy [Template/entry.md](Templat
 
 ## Latest
 
-- [2026-11-24 — ai-island](2026/11/24.md)
-- [2026-11-23 — Joseph Fouché (Oversatt): Portrett av et politisk menneske (Joseph Fouché: Portrait of a Political Man) and Omverden og indre verden hos dyrene (Oversatt): Biokybernetikk (The Environment and Inner World of Animals: Biocybernetics)](2026/11/23.md)
-- [2026-11-22 — ADA-Hood-Simulator](2026/11/22.md)
-- [2026-11-21 — bardo-visualization](2026/11/21.md)
-- [2026-11-20 — ada-density-explorer and ada-fractal-explorer](2026/11/20.md)
+- [2026-11-29 — rainpocket and live demos](2026/11/29.md)
+- [2026-11-28 — ada-go](2026/11/28.md)
+- [2026-11-27 — neuralese-ada](2026/11/27.md)
+- [2026-11-26 — snake-clone and ada-chess](2026/11/26.md)
+- [2026-11-25 — hunter-swarm](2026/11/25.md)
 
 ## Entries
 
@@ -322,5 +322,10 @@ Each day is one Markdown file, `YYYY/MM/DD.md`. Copy [Template/entry.md](Templat
 - [2026-11-22 — ADA-Hood-Simulator](2026/11/22.md)
 - [2026-11-23 — Joseph Fouché (Oversatt): Portrett av et politisk menneske (Joseph Fouché: Portrait of a Political Man) and Omverden og indre verden hos dyrene (Oversatt): Biokybernetikk (The Environment and Inner World of Animals: Biocybernetics)](2026/11/23.md)
 - [2026-11-24 — ai-island](2026/11/24.md)
+- [2026-11-25 — hunter-swarm](2026/11/25.md)
+- [2026-11-26 — snake-clone and ada-chess](2026/11/26.md)
+- [2026-11-27 — neuralese-ada](2026/11/27.md)
+- [2026-11-28 — ada-go](2026/11/28.md)
+- [2026-11-29 — rainpocket and live demos](2026/11/29.md)
 
 LLM disclosure: a language model may help draft or edit an entry; Robert Boettcher decides what is published.
