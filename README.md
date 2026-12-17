@@ -11,6 +11,7 @@ Each day is one Markdown file, `YYYY/MM/DD.md`. Copy [Template/entry.md](Templat
 
 ## Latest
 
+- [2026-12-17 — ufo-system-ada-spark](2026/12/17.md)
 - [2026-12-15 — ask-my-makers and pocket-mind](2026/12/15.md)
 - [2026-12-14 — lern-buch](2026/12/14.md)
 - [2026-12-13 — ada-arena-sim, desert-supply and Pheromone](2026/12/13.md)
@@ -335,5 +336,6 @@ Each day is one Markdown file, `YYYY/MM/DD.md`. Copy [Template/entry.md](Templat
 - [2026-12-13 — ada-arena-sim, desert-supply and Pheromone](2026/12/13.md)
 - [2026-12-14 — lern-buch](2026/12/14.md)
 - [2026-12-15 — ask-my-makers and pocket-mind](2026/12/15.md)
+- [2026-12-17 — ufo-system-ada-spark](2026/12/17.md)
 
 LLM disclosure: a language model may help draft or edit an entry; Robert Boettcher decides what is published.
