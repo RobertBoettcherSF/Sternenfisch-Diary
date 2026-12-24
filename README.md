@@ -11,6 +11,7 @@ Each day is one Markdown file, `YYYY/MM/DD.md`. Copy [Template/entry.md](Templat
 
 ## Latest
 
+- [2026-12-24 — KDP catch-up: five Spanish translations](2026/12/24.md)
 - [2026-12-18 — Blauer-Sand and ufo-system-ada-spark](2026/12/18.md)
 - [2026-12-17 — ufo-system-ada-spark](2026/12/17.md)
 - [2026-12-15 — ask-my-makers and pocket-mind](2026/12/15.md)
